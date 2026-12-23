@@ -1,0 +1,4 @@
+target/
+console/node_modules/
+.claude/
+*.log
